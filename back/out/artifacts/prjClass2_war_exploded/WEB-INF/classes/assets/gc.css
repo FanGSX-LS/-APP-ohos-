@@ -1,0 +1,14 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+@font-face {
+	font-family: 'CustomFont';
+	src: url('@/assets/ttf/bluearchive.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal;
+}
+* {
+	font-family: 'CustomFont', sans-serif;
+	font-size: 15px
+}

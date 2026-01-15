@@ -1,0 +1,25 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Page",
+    "pages/main/Home",
+    "pages/LoginMain",
+    "pages/Login",
+    "pages/main/Forum",
+    "pages/main/PersonalInformation",
+    "pages/Register",
+    "pages/common/LoginPU",
+    "pages/common/ForumContentSubpage",
+    "pages/CommunityService/ParcelPickupService",
+    "pages/CommunityService/HousekeepingAndCleaning",
+    "pages/CommunityService/CommunityHospital",
+    "pages/CommunityService/OnsiteRepair",
+    "pages/CommunityService/Payments",
+    "pages/CommunityService/RepairPage",
+    "pages/common/PostInformation",
+    "pages/common/setting",
+    "pages/api/apilink",
+    "pages/yinsi",
+    "pages/fuwuxieyi"
+  ]
+}

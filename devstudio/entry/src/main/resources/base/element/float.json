@@ -1,0 +1,16 @@
+{
+  "float": [
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    },
+    {
+      "name": "grid_text_size",
+      "value": "13"
+    },
+    {
+      "name": "grid_icon_size",
+      "value": "40"
+    }
+  ]
+}
